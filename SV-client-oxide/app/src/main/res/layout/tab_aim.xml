@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AIMBOT SETTINGS"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/aimbot_enabled"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Включить аимбот" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Размер круга прицеливания" />
+
+        <SeekBar
+            android:id="@+id/circle_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="300" />
+
+        <TextView
+            android:id="@+id/circle_size_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Радиус: 100" />
+
+        <Switch
+            android:id="@+id/auto_attack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Авто-атака" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Фильтр целей:" />
+
+        <CheckBox
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Игроки"
+            android:checked="true" />
+
+        <CheckBox
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Мобы" />
+
+        <CheckBox
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Не целиться в друзей"
+            android:checked="true" />
+
+    </LinearLayout>
+
+</ScrollView>
